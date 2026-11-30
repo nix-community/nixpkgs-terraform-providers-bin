@@ -1,27 +1,27 @@
 {
   "archSrc": {
     "aarch64-darwin": {
-      "sha256": "531ef54cd458e89f2e95dc7b9a1f53201a7677aff96c96ae247455cab5fd12ac",
-      "url": "https://github.com/alekc/terraform-provider-kubectl/releases/download/v3.0.2/terraform-provider-kubectl_3.0.2_darwin_arm64.zip"
+      "sha256": "7fe616a91514a45f5ddf8857d8fd257203d4c5146e6b571d53c23d085328dfa9",
+      "url": "https://github.com/alekc/terraform-provider-kubectl/releases/download/v3.0.3/terraform-provider-kubectl_3.0.3_darwin_arm64.zip"
     },
     "aarch64-linux": {
-      "sha256": "17e127f4ad93c8b41ec06e09312d9b52de172396c00ed2fcf12b968761ad441b",
-      "url": "https://github.com/alekc/terraform-provider-kubectl/releases/download/v3.0.2/terraform-provider-kubectl_3.0.2_linux_arm64.zip"
+      "sha256": "64598159f6cf2806b8175652db5353d7e0ab88509d73cf78fc761a691f3b0d6d",
+      "url": "https://github.com/alekc/terraform-provider-kubectl/releases/download/v3.0.3/terraform-provider-kubectl_3.0.3_linux_arm64.zip"
     },
     "i686-linux": {
-      "sha256": "f46da20db6768349dcd0e16b34f5816cba598e4ec7e7130676b247c914b22ea3",
-      "url": "https://github.com/alekc/terraform-provider-kubectl/releases/download/v3.0.2/terraform-provider-kubectl_3.0.2_linux_386.zip"
+      "sha256": "b80ed4aa622e13d85a4738d39728942647826488470dd1f1962d03002a859dcb",
+      "url": "https://github.com/alekc/terraform-provider-kubectl/releases/download/v3.0.3/terraform-provider-kubectl_3.0.3_linux_386.zip"
     },
     "x86_64-darwin": {
-      "sha256": "50a3471feae5940d14cb624fa66bda0a6e25648fc99d9597acffbcc9c797a03c",
-      "url": "https://github.com/alekc/terraform-provider-kubectl/releases/download/v3.0.2/terraform-provider-kubectl_3.0.2_darwin_amd64.zip"
+      "sha256": "916bd3e4ec792c83cbd5294de2d514dcae73a89ff5721303306638bd30699f1a",
+      "url": "https://github.com/alekc/terraform-provider-kubectl/releases/download/v3.0.3/terraform-provider-kubectl_3.0.3_darwin_amd64.zip"
     },
     "x86_64-linux": {
-      "sha256": "0c81f7280a7dfa59bb3ab068dff183b3e8a13cf5fc21037b52b37976a534bcf9",
-      "url": "https://github.com/alekc/terraform-provider-kubectl/releases/download/v3.0.2/terraform-provider-kubectl_3.0.2_linux_amd64.zip"
+      "sha256": "d08d98ce5164d273361f580dfdc5d892f458a7378c3477426abe6c3f4bc6cf88",
+      "url": "https://github.com/alekc/terraform-provider-kubectl/releases/download/v3.0.3/terraform-provider-kubectl_3.0.3_linux_amd64.zip"
     }
   },
   "owner": "alekc",
   "repo": "kubectl",
-  "version": "3.0.2"
+  "version": "3.0.3"
 }
