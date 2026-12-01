@@ -1,27 +1,27 @@
 {
   "archSrc": {
     "aarch64-darwin": {
-      "sha256": "d73664cadd09cf65c184c597003c59315afe6058d0d47cc76346597ded5479df",
-      "url": "https://github.com/splunk/terraform-provider-splunk/releases/download/v1.6.3/terraform-provider-splunk_1.6.3_darwin_arm64.zip"
+      "sha256": "7ac97ed827b71e3348ae4f16f59ae5f29d3c4aa549f3b5528b33c3682704b241",
+      "url": "https://github.com/splunk/terraform-provider-splunk/releases/download/v1.6.4/terraform-provider-splunk_1.6.4_darwin_arm64.zip"
     },
     "aarch64-linux": {
-      "sha256": "72748229a34967e41980710937e7b25a8c1a39f3da60148be79d16f202f593c0",
-      "url": "https://github.com/splunk/terraform-provider-splunk/releases/download/v1.6.3/terraform-provider-splunk_1.6.3_linux_arm64.zip"
+      "sha256": "728de2c41e7fed5199c34eb9f6ff84c856e9159180c0101481f5a8921e898346",
+      "url": "https://github.com/splunk/terraform-provider-splunk/releases/download/v1.6.4/terraform-provider-splunk_1.6.4_linux_arm64.zip"
     },
     "i686-linux": {
-      "sha256": "9cb93ca62017b62085a9bd4c30db8c582f4d1b278496ef7c5d4b33c46e680726",
-      "url": "https://github.com/splunk/terraform-provider-splunk/releases/download/v1.6.3/terraform-provider-splunk_1.6.3_linux_386.zip"
+      "sha256": "941792a5506edd516b0bf98355a711f1bef0cd3bf8b685411246fab8da8a0952",
+      "url": "https://github.com/splunk/terraform-provider-splunk/releases/download/v1.6.4/terraform-provider-splunk_1.6.4_linux_386.zip"
     },
     "x86_64-darwin": {
-      "sha256": "4f69c32b325b8bb10094fc828278178bc4ceda2daf88e88888c60cabae740a6c",
-      "url": "https://github.com/splunk/terraform-provider-splunk/releases/download/v1.6.3/terraform-provider-splunk_1.6.3_darwin_amd64.zip"
+      "sha256": "f3c5bd05da0fe6864abd09be2d12bc2bb6b311a2127e66c92bb10bceba75d758",
+      "url": "https://github.com/splunk/terraform-provider-splunk/releases/download/v1.6.4/terraform-provider-splunk_1.6.4_darwin_amd64.zip"
     },
     "x86_64-linux": {
-      "sha256": "de967ea70223994ab1f841659b04999c0202e991caa216a77b36c2f5720ca1d4",
-      "url": "https://github.com/splunk/terraform-provider-splunk/releases/download/v1.6.3/terraform-provider-splunk_1.6.3_linux_amd64.zip"
+      "sha256": "381e6f79c45a05810d49d2eb0332c39be894fd9892f6fc74ee505c1d2b3763b1",
+      "url": "https://github.com/splunk/terraform-provider-splunk/releases/download/v1.6.4/terraform-provider-splunk_1.6.4_linux_amd64.zip"
     }
   },
   "owner": "splunk",
   "repo": "splunk",
-  "version": "1.6.3"
+  "version": "1.6.4"
 }
