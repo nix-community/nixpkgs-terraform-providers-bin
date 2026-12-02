@@ -1,27 +1,27 @@
 {
   "archSrc": {
     "aarch64-darwin": {
-      "sha256": "b3df6415bbe0f7021f94bff9e640c42e6d45b4a459ded3d267f10e2104a77760",
-      "url": "https://github.com/hetznercloud/terraform-provider-hcloud/releases/download/v1.70.2/terraform-provider-hcloud_1.70.2_darwin_arm64.zip"
+      "sha256": "c05954badd2a051ea0996f6f612fc9f0f86a7f4ae7bcda9edb9a4aa64231aa9e",
+      "url": "https://github.com/hetznercloud/terraform-provider-hcloud/releases/download/v1.71.0/terraform-provider-hcloud_1.71.0_darwin_arm64.zip"
     },
     "aarch64-linux": {
-      "sha256": "99f3f0778398d7348e5ab7dab42de0c918339a5250d140b6959272e50be4e372",
-      "url": "https://github.com/hetznercloud/terraform-provider-hcloud/releases/download/v1.70.2/terraform-provider-hcloud_1.70.2_linux_arm64.zip"
+      "sha256": "57c197a8d507dfc4a84ae6247dc1d56468a38de08a4a5f619eefe777f237fbe9",
+      "url": "https://github.com/hetznercloud/terraform-provider-hcloud/releases/download/v1.71.0/terraform-provider-hcloud_1.71.0_linux_arm64.zip"
     },
     "i686-linux": {
-      "sha256": "20ced3eec332b587a998ad3d87da322736aef49cb7e561a545a57f9a08000050",
-      "url": "https://github.com/hetznercloud/terraform-provider-hcloud/releases/download/v1.70.2/terraform-provider-hcloud_1.70.2_linux_386.zip"
+      "sha256": "a707972184a9a419cf337c1cd1aee4afa8eeede0a0c3a95cadd0d95be903d435",
+      "url": "https://github.com/hetznercloud/terraform-provider-hcloud/releases/download/v1.71.0/terraform-provider-hcloud_1.71.0_linux_386.zip"
     },
     "x86_64-darwin": {
-      "sha256": "619152b472b9ac266046db9d0c3f85946559ce0791bcb6fc78d278bb555d4572",
-      "url": "https://github.com/hetznercloud/terraform-provider-hcloud/releases/download/v1.70.2/terraform-provider-hcloud_1.70.2_darwin_amd64.zip"
+      "sha256": "f1dbba4e084cbc1c9fa7b350765dffd75ed3b9c4c892048fc636a7c1a9339637",
+      "url": "https://github.com/hetznercloud/terraform-provider-hcloud/releases/download/v1.71.0/terraform-provider-hcloud_1.71.0_darwin_amd64.zip"
     },
     "x86_64-linux": {
-      "sha256": "72b0d26aadcc422ccb17e7a89abf92dfbe52dca6fc80025a934d7c4e058888cd",
-      "url": "https://github.com/hetznercloud/terraform-provider-hcloud/releases/download/v1.70.2/terraform-provider-hcloud_1.70.2_linux_amd64.zip"
+      "sha256": "97c98b829ecea2c4904f1fcd558b3c36dc1cc9b129a579467caa05dcdbd22f00",
+      "url": "https://github.com/hetznercloud/terraform-provider-hcloud/releases/download/v1.71.0/terraform-provider-hcloud_1.71.0_linux_amd64.zip"
     }
   },
   "owner": "hetznercloud",
   "repo": "hcloud",
-  "version": "1.70.2"
+  "version": "1.71.0"
 }
