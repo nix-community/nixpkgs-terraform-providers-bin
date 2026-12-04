@@ -1,27 +1,27 @@
 {
   "archSrc": {
     "aarch64-darwin": {
-      "sha256": "5bb2d4bb39950f97bd21835b187dcc205d483d07260768e789c317e6e011120b",
-      "url": "https://releases.hashicorp.com/terraform-provider-awscc/1.111.0/terraform-provider-awscc_1.111.0_darwin_arm64.zip"
+      "sha256": "a73e791ce53a61369a48c263acbd31ef0732dbe23ed6558a7acfd96e84313307",
+      "url": "https://releases.hashicorp.com/terraform-provider-awscc/1.112.0/terraform-provider-awscc_1.112.0_darwin_arm64.zip"
     },
     "aarch64-linux": {
-      "sha256": "92cb53917967b935642a6eb09724f354a7e163625f46a8e9f557b23e8726dc45",
-      "url": "https://releases.hashicorp.com/terraform-provider-awscc/1.111.0/terraform-provider-awscc_1.111.0_linux_arm64.zip"
+      "sha256": "96d8a2847d8266603cd65ddfc8bad1e2b45783ff97131cd4f6bb523e2a06ba68",
+      "url": "https://releases.hashicorp.com/terraform-provider-awscc/1.112.0/terraform-provider-awscc_1.112.0_linux_arm64.zip"
     },
     "i686-linux": {
-      "sha256": "138bb70b2cb017c6c1ecbc968e00f591cdc99f19366527def07f4294a270d020",
-      "url": "https://releases.hashicorp.com/terraform-provider-awscc/1.111.0/terraform-provider-awscc_1.111.0_linux_386.zip"
+      "sha256": "365aa23138d20bd2d042c7774a9cbf53428581ccec6f16a59dce4dfacc716da4",
+      "url": "https://releases.hashicorp.com/terraform-provider-awscc/1.112.0/terraform-provider-awscc_1.112.0_linux_386.zip"
     },
     "x86_64-darwin": {
-      "sha256": "35ba2775e33e17ce81e5e37c866ff35b0bccc25b0469353fd8b4b4d3b06ae2f3",
-      "url": "https://releases.hashicorp.com/terraform-provider-awscc/1.111.0/terraform-provider-awscc_1.111.0_darwin_amd64.zip"
+      "sha256": "80b89fc4d0ee942d9caf7aba122dcccf005204482c7b47dfba97f08523ae94fa",
+      "url": "https://releases.hashicorp.com/terraform-provider-awscc/1.112.0/terraform-provider-awscc_1.112.0_darwin_amd64.zip"
     },
     "x86_64-linux": {
-      "sha256": "19301825a620c1d415c20666f040fce7b8bad697c881188266af5dc40fc28f4b",
-      "url": "https://releases.hashicorp.com/terraform-provider-awscc/1.111.0/terraform-provider-awscc_1.111.0_linux_amd64.zip"
+      "sha256": "2597f6ef1a2aa772ce872d3a7ef255e1f6a176cadb9e8afb905ef8840a138113",
+      "url": "https://releases.hashicorp.com/terraform-provider-awscc/1.112.0/terraform-provider-awscc_1.112.0_linux_amd64.zip"
     }
   },
   "owner": "hashicorp",
   "repo": "awscc",
-  "version": "1.111.0"
+  "version": "1.112.0"
 }

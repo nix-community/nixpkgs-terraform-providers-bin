@@ -1,27 +1,27 @@
 {
   "archSrc": {
     "aarch64-darwin": {
-      "sha256": "9e58ab011c415054a5db9dbdc7b0a92a1761237f004307aaff840f6a814864c5",
-      "url": "https://releases.hashicorp.com/terraform-provider-aws/6.74.0/terraform-provider-aws_6.74.0_darwin_arm64.zip"
+      "sha256": "293b633822e6340a9b2678d9961f403cd3600351632c9fe6f39d19bc81fc38a2",
+      "url": "https://releases.hashicorp.com/terraform-provider-aws/6.75.0/terraform-provider-aws_6.75.0_darwin_arm64.zip"
     },
     "aarch64-linux": {
-      "sha256": "03b01f71035a843b1e7c9b487be345a9b13cf2bd48d859ba0eb33690158b6ad5",
-      "url": "https://releases.hashicorp.com/terraform-provider-aws/6.74.0/terraform-provider-aws_6.74.0_linux_arm64.zip"
+      "sha256": "928abd221fddebbe04b4a0f7ac65649b67cd56c4a4a49f941aa79103612f53a1",
+      "url": "https://releases.hashicorp.com/terraform-provider-aws/6.75.0/terraform-provider-aws_6.75.0_linux_arm64.zip"
     },
     "i686-linux": {
-      "sha256": "0195ddb9287fe55c791d473cb8f9d4a14652d3f355790ad8ad52d76636b21b3d",
-      "url": "https://releases.hashicorp.com/terraform-provider-aws/6.74.0/terraform-provider-aws_6.74.0_linux_386.zip"
+      "sha256": "8e221634ea257cef779d7d940f53dc1b28f48f1c9acda50e3e239221be4c723c",
+      "url": "https://releases.hashicorp.com/terraform-provider-aws/6.75.0/terraform-provider-aws_6.75.0_linux_386.zip"
     },
     "x86_64-darwin": {
-      "sha256": "54adb2bb17ac83894464f534662277f8e3a8fd48580ef91ae163fef24f3aae61",
-      "url": "https://releases.hashicorp.com/terraform-provider-aws/6.74.0/terraform-provider-aws_6.74.0_darwin_amd64.zip"
+      "sha256": "116da9e475b3ea531f3bece1554acd8cd0ef3818df67101306be80873d835d7e",
+      "url": "https://releases.hashicorp.com/terraform-provider-aws/6.75.0/terraform-provider-aws_6.75.0_darwin_amd64.zip"
     },
     "x86_64-linux": {
-      "sha256": "2ede1946c7da024987f949000b07c274f81b387f994ab694f788721f338dd345",
-      "url": "https://releases.hashicorp.com/terraform-provider-aws/6.74.0/terraform-provider-aws_6.74.0_linux_amd64.zip"
+      "sha256": "6b59582cebdf72fbd59bb5d857c2e6c9e1621d3e6aac0ebd74ec86616de80c6a",
+      "url": "https://releases.hashicorp.com/terraform-provider-aws/6.75.0/terraform-provider-aws_6.75.0_linux_amd64.zip"
     }
   },
   "owner": "hashicorp",
   "repo": "aws",
-  "version": "6.74.0"
+  "version": "6.75.0"
 }

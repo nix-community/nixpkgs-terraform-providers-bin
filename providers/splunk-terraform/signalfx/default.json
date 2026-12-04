@@ -1,27 +1,27 @@
 {
   "archSrc": {
     "aarch64-darwin": {
-      "sha256": "4e10b4c951ecd04c787ffbba2aff300f90e385e337641b391208721035766b24",
-      "url": "https://github.com/splunk-terraform/terraform-provider-signalfx/releases/download/v9.36.0/terraform-provider-signalfx_9.36.0_darwin_arm64.zip"
+      "sha256": "9ec8315e86caaed2d7f15c221f9b3d740e995aa2a9dde59bbdc2be265497f5cf",
+      "url": "https://github.com/splunk-terraform/terraform-provider-signalfx/releases/download/v9.37.0/terraform-provider-signalfx_9.37.0_darwin_arm64.zip"
     },
     "aarch64-linux": {
-      "sha256": "e52a18a0ea712bb6b54a2bf89286d47ef4741b3f376a7f942821a150539b9d84",
-      "url": "https://github.com/splunk-terraform/terraform-provider-signalfx/releases/download/v9.36.0/terraform-provider-signalfx_9.36.0_linux_arm64.zip"
+      "sha256": "8952df12bc3dfe098b07f96c79771467981cc0d8ed03e1bd9d21e02d614c0d6a",
+      "url": "https://github.com/splunk-terraform/terraform-provider-signalfx/releases/download/v9.37.0/terraform-provider-signalfx_9.37.0_linux_arm64.zip"
     },
     "i686-linux": {
-      "sha256": "75216a6bd91392bd45d86ea07f01f1e4703caa427066f27adc949bf5b5359937",
-      "url": "https://github.com/splunk-terraform/terraform-provider-signalfx/releases/download/v9.36.0/terraform-provider-signalfx_9.36.0_linux_386.zip"
+      "sha256": "d31efd8cb2c4cf5060c59cc4bca753a1c9740e808fccaaff6a7b6dea86f57a98",
+      "url": "https://github.com/splunk-terraform/terraform-provider-signalfx/releases/download/v9.37.0/terraform-provider-signalfx_9.37.0_linux_386.zip"
     },
     "x86_64-darwin": {
-      "sha256": "d317605060ab43bea5590a085555940125db303533979f3a79a432e9fa0c034d",
-      "url": "https://github.com/splunk-terraform/terraform-provider-signalfx/releases/download/v9.36.0/terraform-provider-signalfx_9.36.0_darwin_amd64.zip"
+      "sha256": "ea6441dfb25838ccf80d327b5d2b6e2846c5b8ef52c4e2fb3564c6e86df6ae61",
+      "url": "https://github.com/splunk-terraform/terraform-provider-signalfx/releases/download/v9.37.0/terraform-provider-signalfx_9.37.0_darwin_amd64.zip"
     },
     "x86_64-linux": {
-      "sha256": "f3db600e1fdafe3ffdf584c17f1153ff91abc586af266a02886a89adb7ffbeaa",
-      "url": "https://github.com/splunk-terraform/terraform-provider-signalfx/releases/download/v9.36.0/terraform-provider-signalfx_9.36.0_linux_amd64.zip"
+      "sha256": "46d7620b1d0192b799be6ef146579fb71aed76ade3e16a96651dbdd43ae8a4dc",
+      "url": "https://github.com/splunk-terraform/terraform-provider-signalfx/releases/download/v9.37.0/terraform-provider-signalfx_9.37.0_linux_amd64.zip"
     }
   },
   "owner": "splunk-terraform",
   "repo": "signalfx",
-  "version": "9.36.0"
+  "version": "9.37.0"
 }
