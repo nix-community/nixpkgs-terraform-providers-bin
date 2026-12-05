@@ -1,27 +1,27 @@
 {
   "archSrc": {
     "aarch64-darwin": {
-      "sha256": "e4b1762bb89ee7dac2077c330e0b320e261102725e512915f394bc615ecd9f11",
-      "url": "https://github.com/aminueza/terraform-provider-minio/releases/download/v3.48.0/terraform-provider-minio_3.48.0_darwin_arm64.zip"
+      "sha256": "b2203576ba50d1dc4fe276577aab6acd1265243cdd27a9bfa24ff9923d576ad8",
+      "url": "https://github.com/aminueza/terraform-provider-minio/releases/download/v3.48.1/terraform-provider-minio_3.48.1_darwin_arm64.zip"
     },
     "aarch64-linux": {
-      "sha256": "6913f50775e9f92fd1aad0fcb2c4352f168871f8e5461243b9179118f21e72ca",
-      "url": "https://github.com/aminueza/terraform-provider-minio/releases/download/v3.48.0/terraform-provider-minio_3.48.0_linux_arm64.zip"
+      "sha256": "95f2c7e9391fcf591b3cab0cc4c0939e6a59b33c009ac90257ea496ad8443fe6",
+      "url": "https://github.com/aminueza/terraform-provider-minio/releases/download/v3.48.1/terraform-provider-minio_3.48.1_linux_arm64.zip"
     },
     "i686-linux": {
-      "sha256": "9b47d83f9298a55206bf7900abc8b799f834b976a0d1cb503694efa84ddccb54",
-      "url": "https://github.com/aminueza/terraform-provider-minio/releases/download/v3.48.0/terraform-provider-minio_3.48.0_linux_386.zip"
+      "sha256": "cf637d98cdad7d549959bcb1e02e040f45e18551def05c93f1b7512dd65b3f49",
+      "url": "https://github.com/aminueza/terraform-provider-minio/releases/download/v3.48.1/terraform-provider-minio_3.48.1_linux_386.zip"
     },
     "x86_64-darwin": {
-      "sha256": "3be744135f99a1580e303eb73a8625506c692591f9ddda5b310ddba506fe90ab",
-      "url": "https://github.com/aminueza/terraform-provider-minio/releases/download/v3.48.0/terraform-provider-minio_3.48.0_darwin_amd64.zip"
+      "sha256": "812f25521eb75f64f881ccac411cd2cfc0fbc4e823cdf3b91444cb4dced8ad08",
+      "url": "https://github.com/aminueza/terraform-provider-minio/releases/download/v3.48.1/terraform-provider-minio_3.48.1_darwin_amd64.zip"
     },
     "x86_64-linux": {
-      "sha256": "567d77e5cb99adc4c007dcc0fb7cef261405ed31e95385e63284081e2d7d6a4f",
-      "url": "https://github.com/aminueza/terraform-provider-minio/releases/download/v3.48.0/terraform-provider-minio_3.48.0_linux_amd64.zip"
+      "sha256": "0927135f118bc7923538ffa977b189a4ae8b7f97dd3b38ab14f3236ea13c2909",
+      "url": "https://github.com/aminueza/terraform-provider-minio/releases/download/v3.48.1/terraform-provider-minio_3.48.1_linux_amd64.zip"
     }
   },
   "owner": "aminueza",
   "repo": "minio",
-  "version": "3.48.0"
+  "version": "3.48.1"
 }
