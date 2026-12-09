@@ -1,27 +1,27 @@
 {
   "archSrc": {
     "aarch64-darwin": {
-      "sha256": "29bccf97d6a38cd148826b33693279ac541261a2f9921c97c30a546cb069f145",
-      "url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.125.1/terraform-provider-proxmox_0.125.1_darwin_arm64.zip"
+      "sha256": "24f26167eaa265ab73e620975a8c2d8b2369509b0a730ca0797c6036cdba5e44",
+      "url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.125.2/terraform-provider-proxmox_0.125.2_darwin_arm64.zip"
     },
     "aarch64-linux": {
-      "sha256": "ba32fd51459d685d85bc94ec96d65f907c8d449965c1e2eafaa97e68efe3a124",
-      "url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.125.1/terraform-provider-proxmox_0.125.1_linux_arm64.zip"
+      "sha256": "d828629031c988c720dbc1a383bd58f9862e977662ec0751b45c2b38305d1401",
+      "url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.125.2/terraform-provider-proxmox_0.125.2_linux_arm64.zip"
     },
     "i686-linux": {
-      "sha256": "ca39bfd37d68ea0e1d08efd00da78a03bf42ea8d129bfb4d29db3a052f75fb36",
-      "url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.125.1/terraform-provider-proxmox_0.125.1_linux_386.zip"
+      "sha256": "100dec41ffaca3388116b17de8555981a17a3019b9b3f76c8d41f84294994aab",
+      "url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.125.2/terraform-provider-proxmox_0.125.2_linux_386.zip"
     },
     "x86_64-darwin": {
-      "sha256": "7b6e3914c936c72c78ba4b4b620cb955df94518a7545b5bf98f16b847f33385c",
-      "url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.125.1/terraform-provider-proxmox_0.125.1_darwin_amd64.zip"
+      "sha256": "7d53936934279bdc5dfb308b8042436e577c66e6de364890b2eb8a7a996b02b4",
+      "url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.125.2/terraform-provider-proxmox_0.125.2_darwin_amd64.zip"
     },
     "x86_64-linux": {
-      "sha256": "bfd7106b11044d7363fb0885f6b32cab976a622780bb8f4c4f2eb9d09d97418e",
-      "url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.125.1/terraform-provider-proxmox_0.125.1_linux_amd64.zip"
+      "sha256": "3a37b2aa3973036df5d1596767ee452f9263feac2c2347b2f69e93d3cb8cc53a",
+      "url": "https://github.com/bpg/terraform-provider-proxmox/releases/download/v0.125.2/terraform-provider-proxmox_0.125.2_linux_amd64.zip"
     }
   },
   "owner": "bpg",
   "repo": "proxmox",
-  "version": "0.125.1"
+  "version": "0.125.2"
 }

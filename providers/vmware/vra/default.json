@@ -1,27 +1,27 @@
 {
   "archSrc": {
     "aarch64-darwin": {
-      "sha256": "5b47e68585e7a0ddca2c90a57c9a3654358cc5a2a97b2bf672ea057a5914c615",
-      "url": "https://github.com/vmware/terraform-provider-vra/releases/download/v0.17.5/terraform-provider-vra_0.17.5_darwin_arm64.zip"
+      "sha256": "ba3fef376ba576566cd4235089295bfe7155651af0b232f895f5d3d358d1fd84",
+      "url": "https://github.com/vmware/terraform-provider-vra/releases/download/v0.17.6/terraform-provider-vra_0.17.6_darwin_arm64.zip"
     },
     "aarch64-linux": {
-      "sha256": "ae7263717b24f472be9d1959f9f70986be3ef9f63f77706d13751afc0a048502",
-      "url": "https://github.com/vmware/terraform-provider-vra/releases/download/v0.17.5/terraform-provider-vra_0.17.5_linux_arm64.zip"
+      "sha256": "96a9941e8251a91938e3bde0164e81df687ba63f5e53e89ea7d4abda3dbce805",
+      "url": "https://github.com/vmware/terraform-provider-vra/releases/download/v0.17.6/terraform-provider-vra_0.17.6_linux_arm64.zip"
     },
     "i686-linux": {
-      "sha256": "48a040b7f7809c82e7c08f7bd2bc2309f3f94c6f3f5c610054a42349f32537d9",
-      "url": "https://github.com/vmware/terraform-provider-vra/releases/download/v0.17.5/terraform-provider-vra_0.17.5_linux_386.zip"
+      "sha256": "ca8e1baa2d527119244c1eb32bfd659ee4f2cb37741a84071ac6cae696ff2ef0",
+      "url": "https://github.com/vmware/terraform-provider-vra/releases/download/v0.17.6/terraform-provider-vra_0.17.6_linux_386.zip"
     },
     "x86_64-darwin": {
-      "sha256": "201a7a92c743f11dc7792c2266a54eccf8e30d585431f158a2fd8b31637db897",
-      "url": "https://github.com/vmware/terraform-provider-vra/releases/download/v0.17.5/terraform-provider-vra_0.17.5_darwin_amd64.zip"
+      "sha256": "8d8b474d00458c3767802874f4ec924ec39b57d6b392ff479e0fd09a933e2757",
+      "url": "https://github.com/vmware/terraform-provider-vra/releases/download/v0.17.6/terraform-provider-vra_0.17.6_darwin_amd64.zip"
     },
     "x86_64-linux": {
-      "sha256": "9cf2a2b3c327c65fb04e403f04acd7f751d1a49dca05f1593ab870cbe03f18b0",
-      "url": "https://github.com/vmware/terraform-provider-vra/releases/download/v0.17.5/terraform-provider-vra_0.17.5_linux_amd64.zip"
+      "sha256": "ee924b55dd6d955a70e3e876d9a4d504f4489c6321fc11bd9cd7320f46cd96be",
+      "url": "https://github.com/vmware/terraform-provider-vra/releases/download/v0.17.6/terraform-provider-vra_0.17.6_linux_amd64.zip"
     }
   },
   "owner": "vmware",
   "repo": "vra",
-  "version": "0.17.5"
+  "version": "0.17.6"
 }
