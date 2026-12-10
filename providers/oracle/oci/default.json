@@ -1,27 +1,27 @@
 {
   "archSrc": {
     "aarch64-darwin": {
-      "sha256": "7963d19494dad726dcbc4286a952c6a4baacd6405a35e96d9869a2706b26a336",
-      "url": "https://github.com/oracle/terraform-provider-oci/releases/download/v9.15.0/terraform-provider-oci_9.15.0_darwin_arm64.zip"
+      "sha256": "df2c426abb3d7a2b2654a3f14ab44a4473cec140afe545b98102ab259433367c",
+      "url": "https://github.com/oracle/terraform-provider-oci/releases/download/v9.16.0/terraform-provider-oci_9.16.0_darwin_arm64.zip"
     },
     "aarch64-linux": {
-      "sha256": "c82b30d506fd6d575faba4ead7e4bea2ad673b42726418d67b174407c9c67e9d",
-      "url": "https://github.com/oracle/terraform-provider-oci/releases/download/v9.15.0/terraform-provider-oci_9.15.0_linux_arm64.zip"
+      "sha256": "4909484fa5024b20b063a76cad6e223339afe3593779cf13e02efe59861525ee",
+      "url": "https://github.com/oracle/terraform-provider-oci/releases/download/v9.16.0/terraform-provider-oci_9.16.0_linux_arm64.zip"
     },
     "i686-linux": {
-      "sha256": "b391e7ef68229e443d53700f7aa1da7e99b3ea6e64849e7f74b34d6271e609f3",
-      "url": "https://github.com/oracle/terraform-provider-oci/releases/download/v9.15.0/terraform-provider-oci_9.15.0_linux_386.zip"
+      "sha256": "b951188640869eea157d93eaa0e6f7cb43dadd9a0bd24cc1e9f2c3825f56145a",
+      "url": "https://github.com/oracle/terraform-provider-oci/releases/download/v9.16.0/terraform-provider-oci_9.16.0_linux_386.zip"
     },
     "x86_64-darwin": {
-      "sha256": "00fa568231f9930026b3d32f5f7520c9c2d3508a146aa82eb0968516407a993a",
-      "url": "https://github.com/oracle/terraform-provider-oci/releases/download/v9.15.0/terraform-provider-oci_9.15.0_darwin_amd64.zip"
+      "sha256": "b88fe855e23e14b80a8ec2bbcd98f5be15774df7ef3a1cc9ad9790cb8461ec3d",
+      "url": "https://github.com/oracle/terraform-provider-oci/releases/download/v9.16.0/terraform-provider-oci_9.16.0_darwin_amd64.zip"
     },
     "x86_64-linux": {
-      "sha256": "86afe8800fc4f327ca93c6246f7a3c1095447c7bc34801e9c48e4d89141a3d17",
-      "url": "https://github.com/oracle/terraform-provider-oci/releases/download/v9.15.0/terraform-provider-oci_9.15.0_linux_amd64.zip"
+      "sha256": "02a653b8b4a8f33dc2c9f4095cdde66fa7e9da8e43ba04af8ac171058069afd3",
+      "url": "https://github.com/oracle/terraform-provider-oci/releases/download/v9.16.0/terraform-provider-oci_9.16.0_linux_amd64.zip"
     }
   },
   "owner": "oracle",
   "repo": "oci",
-  "version": "9.15.0"
+  "version": "9.16.0"
 }

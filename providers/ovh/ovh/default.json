@@ -1,27 +1,27 @@
 {
   "archSrc": {
     "aarch64-darwin": {
-      "sha256": "b3dcdadc0276559ae7faa7eec961e79e355a78ab26f66be5f6cd2b7cdd482f13",
-      "url": "https://github.com/ovh/terraform-provider-ovh/releases/download/v2.26.0/terraform-provider-ovh_2.26.0_darwin_arm64.zip"
+      "sha256": "b25c598de1929c08b24c8363108a1907b469203b30ef455cbf332dd6790bf590",
+      "url": "https://github.com/ovh/terraform-provider-ovh/releases/download/v2.27.0/terraform-provider-ovh_2.27.0_darwin_arm64.zip"
     },
     "aarch64-linux": {
-      "sha256": "f5d391feb0b932c5aaf2828906ae2a01c3bed328107ec01dfb50a46d9c401ded",
-      "url": "https://github.com/ovh/terraform-provider-ovh/releases/download/v2.26.0/terraform-provider-ovh_2.26.0_linux_arm64.zip"
+      "sha256": "94347267c25f966b03fa2c4842c3cd13183d23452b7c00f868416dd180fe5f9b",
+      "url": "https://github.com/ovh/terraform-provider-ovh/releases/download/v2.27.0/terraform-provider-ovh_2.27.0_linux_arm64.zip"
     },
     "i686-linux": {
-      "sha256": "c2a9a63ca280c85e26e849aa90caf740f1d7b033380d1971112259388997267c",
-      "url": "https://github.com/ovh/terraform-provider-ovh/releases/download/v2.26.0/terraform-provider-ovh_2.26.0_linux_386.zip"
+      "sha256": "182c4616dc09e55e150a7f0c10d60bd2c183ea1ca08ef3188657f4f1b286a940",
+      "url": "https://github.com/ovh/terraform-provider-ovh/releases/download/v2.27.0/terraform-provider-ovh_2.27.0_linux_386.zip"
     },
     "x86_64-darwin": {
-      "sha256": "b11fb62c617847fa4c5e5f2a756cd0cfa34243c6bbdaef5005805345916582aa",
-      "url": "https://github.com/ovh/terraform-provider-ovh/releases/download/v2.26.0/terraform-provider-ovh_2.26.0_darwin_amd64.zip"
+      "sha256": "e46334e6dcc2d4c626433bf269a4d18e4ab30557fc8cc98a6c565b725ab51eac",
+      "url": "https://github.com/ovh/terraform-provider-ovh/releases/download/v2.27.0/terraform-provider-ovh_2.27.0_darwin_amd64.zip"
     },
     "x86_64-linux": {
-      "sha256": "f6a5d0bfc5c8731530d5d582c9f3964a4942ca4002dcd09b4f98bd52a2e304d3",
-      "url": "https://github.com/ovh/terraform-provider-ovh/releases/download/v2.26.0/terraform-provider-ovh_2.26.0_linux_amd64.zip"
+      "sha256": "3e0f283d8caa8d9b74369da6405168da4faff583786903281a591fa7fc37f498",
+      "url": "https://github.com/ovh/terraform-provider-ovh/releases/download/v2.27.0/terraform-provider-ovh_2.27.0_linux_amd64.zip"
     }
   },
   "owner": "ovh",
   "repo": "ovh",
-  "version": "2.26.0"
+  "version": "2.27.0"
 }
