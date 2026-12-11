@@ -1,27 +1,27 @@
 {
   "archSrc": {
     "aarch64-darwin": {
-      "sha256": "f518c572c9806e1285ba82d33a6f65fa989383c2a5baba2398867b8038b91f2d",
-      "url": "https://github.com/fluxcd/terraform-provider-flux/releases/download/v1.10.1/terraform-provider-flux_1.10.1_darwin_arm64.zip"
+      "sha256": "83c195c316351a69e725ae5374ba33d064a014e3b2ea677ab9f38c20c934a55b",
+      "url": "https://github.com/fluxcd/terraform-provider-flux/releases/download/v1.10.2/terraform-provider-flux_1.10.2_darwin_arm64.zip"
     },
     "aarch64-linux": {
-      "sha256": "e3fc04c5d1dda3eca7964673ef331f91975ccd00bdee6970feb44aa78d14830a",
-      "url": "https://github.com/fluxcd/terraform-provider-flux/releases/download/v1.10.1/terraform-provider-flux_1.10.1_linux_arm64.zip"
+      "sha256": "b793d0d6faebf4da31bd6a41414d733b3170f9b9ffa6a1225a208cdf91f47409",
+      "url": "https://github.com/fluxcd/terraform-provider-flux/releases/download/v1.10.2/terraform-provider-flux_1.10.2_linux_arm64.zip"
     },
     "i686-linux": {
-      "sha256": "ef30a7eb1ef394b38135854b6b34613313eb781be9f8e3df3f275ab894a94842",
-      "url": "https://github.com/fluxcd/terraform-provider-flux/releases/download/v1.10.1/terraform-provider-flux_1.10.1_linux_386.zip"
+      "sha256": "f32377b162caea617ff4985c2efc1a2ed4ade44c5032409a2ed7d274fc6853af",
+      "url": "https://github.com/fluxcd/terraform-provider-flux/releases/download/v1.10.2/terraform-provider-flux_1.10.2_linux_386.zip"
     },
     "x86_64-darwin": {
-      "sha256": "63c6f28f6cfbc68883f582d813390db8330ab10a572ac0b5d6a0ae9f8678a860",
-      "url": "https://github.com/fluxcd/terraform-provider-flux/releases/download/v1.10.1/terraform-provider-flux_1.10.1_darwin_amd64.zip"
+      "sha256": "231456b64bdcfed55bf5d77ab8eeef8b8fb129ed5cc1dd250dae8ad94069449e",
+      "url": "https://github.com/fluxcd/terraform-provider-flux/releases/download/v1.10.2/terraform-provider-flux_1.10.2_darwin_amd64.zip"
     },
     "x86_64-linux": {
-      "sha256": "13c9e67ebe53b2ed935afc0f0711a029c98241ef915f65dcb75d7b7e295d537b",
-      "url": "https://github.com/fluxcd/terraform-provider-flux/releases/download/v1.10.1/terraform-provider-flux_1.10.1_linux_amd64.zip"
+      "sha256": "f6c02145d998d38461d0b1cc6ad3e5a6c5d22d381588dec7efa2510a680b0b78",
+      "url": "https://github.com/fluxcd/terraform-provider-flux/releases/download/v1.10.2/terraform-provider-flux_1.10.2_linux_amd64.zip"
     }
   },
   "owner": "fluxcd",
   "repo": "flux",
-  "version": "1.10.1"
+  "version": "1.10.2"
 }
