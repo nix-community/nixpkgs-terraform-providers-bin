@@ -1,27 +1,27 @@
 {
   "archSrc": {
     "aarch64-darwin": {
-      "sha256": "bfd8c94c1d6b22a6433a343ece6837e4da132383b8439823eccd05adb6aa7175",
-      "url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v5.2.0/terraform-provider-grafana_5.2.0_darwin_arm64.zip"
+      "sha256": "8b9890783f85bf1efc911e891b03c25df9fb9918410c7e7a2e7c84d0a432504f",
+      "url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v5.3.0/terraform-provider-grafana_5.3.0_darwin_arm64.zip"
     },
     "aarch64-linux": {
-      "sha256": "74339d3492670838cd790c6fefbd16f254a2ec9d047c6c74c4fe8f3d50b9c449",
-      "url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v5.2.0/terraform-provider-grafana_5.2.0_linux_arm64.zip"
+      "sha256": "d2f462d362997e20be9bbeb32d359b06af89b24e2c021a8329c8ce8299436fa8",
+      "url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v5.3.0/terraform-provider-grafana_5.3.0_linux_arm64.zip"
     },
     "i686-linux": {
-      "sha256": "8d776c5e59eace5863f78e111e0a91ec9dbc7872d5c53c6e9979f9e32d4569f3",
-      "url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v5.2.0/terraform-provider-grafana_5.2.0_linux_386.zip"
+      "sha256": "8a79737658cd1a0e35be65cd065653384ffbf0d5481a987b049bf2b4f990a77c",
+      "url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v5.3.0/terraform-provider-grafana_5.3.0_linux_386.zip"
     },
     "x86_64-darwin": {
-      "sha256": "2a360cf160afe307e68ecd3d22b1ae52a685c0ad58fb5cd6f522bd1706976100",
-      "url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v5.2.0/terraform-provider-grafana_5.2.0_darwin_amd64.zip"
+      "sha256": "61f00190d58b4c9f739811762db5884e90aa5de74ac0fccd2c6db7faf53ace8c",
+      "url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v5.3.0/terraform-provider-grafana_5.3.0_darwin_amd64.zip"
     },
     "x86_64-linux": {
-      "sha256": "b38cee6311ba39fa19de291854236b0e17d2d3464364410097ee8b4219c3d697",
-      "url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v5.2.0/terraform-provider-grafana_5.2.0_linux_amd64.zip"
+      "sha256": "8d4ba475fd8e33801aab4572c8bef0afd5eab7074c8f83b01f217a4142a33b9d",
+      "url": "https://github.com/grafana/terraform-provider-grafana/releases/download/v5.3.0/terraform-provider-grafana_5.3.0_linux_amd64.zip"
     }
   },
   "owner": "grafana",
   "repo": "grafana",
-  "version": "5.2.0"
+  "version": "5.3.0"
 }
