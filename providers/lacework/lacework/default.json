@@ -1,27 +1,27 @@
 {
   "archSrc": {
     "aarch64-darwin": {
-      "sha256": "343f00a2064706c192e5519773ad03a9449642a67f4d312bf93b8444869b18d5",
-      "url": "https://github.com/lacework/terraform-provider-lacework/releases/download/v2.8.1/terraform-provider-lacework_2.8.1_darwin_arm64.zip"
+      "sha256": "cecb4e0a8610ca825006d0826166c74c6102e04c2ae42b302ddf9edc5339952b",
+      "url": "https://github.com/lacework/terraform-provider-lacework/releases/download/v2.9.0/terraform-provider-lacework_2.9.0_darwin_arm64.zip"
     },
     "aarch64-linux": {
-      "sha256": "d4d50a8d438191dec32786aa3e6998302adb2c97611f3d5df08c0fe45551fced",
-      "url": "https://github.com/lacework/terraform-provider-lacework/releases/download/v2.8.1/terraform-provider-lacework_2.8.1_linux_arm64.zip"
+      "sha256": "d33a87a78f2be305449bc1faf89607540fa681ff16742dfbb629807d3c8ea195",
+      "url": "https://github.com/lacework/terraform-provider-lacework/releases/download/v2.9.0/terraform-provider-lacework_2.9.0_linux_arm64.zip"
     },
     "i686-linux": {
-      "sha256": "c840b9fd8b2dd37e2369991c644eeac26a8833fb6e4197802c43962d3c9e57e7",
-      "url": "https://github.com/lacework/terraform-provider-lacework/releases/download/v2.8.1/terraform-provider-lacework_2.8.1_linux_386.zip"
+      "sha256": "aa1acfbebde434d5b5df5faea02d32cb6a272fddbb451949d758706795b72e26",
+      "url": "https://github.com/lacework/terraform-provider-lacework/releases/download/v2.9.0/terraform-provider-lacework_2.9.0_linux_386.zip"
     },
     "x86_64-darwin": {
-      "sha256": "603fecf55d9e8f7d6feb1209653c866f6eba68d3c80c0f24036d2c93e8e36477",
-      "url": "https://github.com/lacework/terraform-provider-lacework/releases/download/v2.8.1/terraform-provider-lacework_2.8.1_darwin_amd64.zip"
+      "sha256": "2979b3817161c0fe8178bf689bf01557c0bbe20baa5e562efac1228a3b73894b",
+      "url": "https://github.com/lacework/terraform-provider-lacework/releases/download/v2.9.0/terraform-provider-lacework_2.9.0_darwin_amd64.zip"
     },
     "x86_64-linux": {
-      "sha256": "8eb9508894bdc881da5a8ab8228d5d76fcddfb32e89d57dfb78281d66d7c16e0",
-      "url": "https://github.com/lacework/terraform-provider-lacework/releases/download/v2.8.1/terraform-provider-lacework_2.8.1_linux_amd64.zip"
+      "sha256": "362eebbbe6fd38cffdf7506aca811ec7b92c470d2133e4b5f5e6dcd2e950acfe",
+      "url": "https://github.com/lacework/terraform-provider-lacework/releases/download/v2.9.0/terraform-provider-lacework_2.9.0_linux_amd64.zip"
     }
   },
   "owner": "lacework",
   "repo": "lacework",
-  "version": "2.8.1"
+  "version": "2.9.0"
 }

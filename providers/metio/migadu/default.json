@@ -1,27 +1,27 @@
 {
   "archSrc": {
     "aarch64-darwin": {
-      "sha256": "5bf61ec1ba3f83fb4ce9796f4ef2548244dd899e8c5ebc95053b8328ac7e13a6",
-      "url": "https://github.com/metio/terraform-provider-migadu/releases/download/2026.12.8/terraform-provider-migadu_2026.12.8_darwin_arm64.zip"
+      "sha256": "a1e17e0ab5a17e7998636a9de0f6b9791b7a03918f80b01e19f8928711f9b845",
+      "url": "https://github.com/metio/terraform-provider-migadu/releases/download/2026.12.16/terraform-provider-migadu_2026.12.16_darwin_arm64.zip"
     },
     "aarch64-linux": {
-      "sha256": "ac7c7dc80c538d437336cf6847238cdd07f85281976c4c5b3f4e4e6e3a839fcb",
-      "url": "https://github.com/metio/terraform-provider-migadu/releases/download/2026.12.8/terraform-provider-migadu_2026.12.8_linux_arm64.zip"
+      "sha256": "5a05391e5ff32e0c25709b4124c685448b1aa5ea2d0c0d69fcfb6591ac04ef4d",
+      "url": "https://github.com/metio/terraform-provider-migadu/releases/download/2026.12.16/terraform-provider-migadu_2026.12.16_linux_arm64.zip"
     },
     "i686-linux": {
-      "sha256": "e66f5d54a6ebb276659f9e34366c809e505d9e285818372229960e04d94a1325",
-      "url": "https://github.com/metio/terraform-provider-migadu/releases/download/2026.12.8/terraform-provider-migadu_2026.12.8_linux_386.zip"
+      "sha256": "da35d1a614ad632b28a74a2062c6c90f51c2c5366855f4b0c4cc24218fd85c64",
+      "url": "https://github.com/metio/terraform-provider-migadu/releases/download/2026.12.16/terraform-provider-migadu_2026.12.16_linux_386.zip"
     },
     "x86_64-darwin": {
-      "sha256": "97ae8c03429bf6a4587b8531da104e76687d8335b4062585e033bb5c2babd3ee",
-      "url": "https://github.com/metio/terraform-provider-migadu/releases/download/2026.12.8/terraform-provider-migadu_2026.12.8_darwin_amd64.zip"
+      "sha256": "fef91aae207ea48f29c072c446d0d93628d007baea2f0a34bcc01bffb797b29b",
+      "url": "https://github.com/metio/terraform-provider-migadu/releases/download/2026.12.16/terraform-provider-migadu_2026.12.16_darwin_amd64.zip"
     },
     "x86_64-linux": {
-      "sha256": "2e0874791946816db334ae57dd5fbabee74f21cd0eb9a9b34561d534b709ab87",
-      "url": "https://github.com/metio/terraform-provider-migadu/releases/download/2026.12.8/terraform-provider-migadu_2026.12.8_linux_amd64.zip"
+      "sha256": "961640381c92ed0946b6afc511342449a0c34ac5b065c953cdd3730add4e951c",
+      "url": "https://github.com/metio/terraform-provider-migadu/releases/download/2026.12.16/terraform-provider-migadu_2026.12.16_linux_amd64.zip"
     }
   },
   "owner": "metio",
   "repo": "migadu",
-  "version": "2026.12.8"
+  "version": "2026.12.16"
 }
