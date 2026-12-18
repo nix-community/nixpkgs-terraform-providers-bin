@@ -1,27 +1,27 @@
 {
   "archSrc": {
     "aarch64-darwin": {
-      "sha256": "7cf7dd253e154498ecdc3ecbbc8485d6f435ec5c8cc68f19ea9f69d9c2eff5b1",
-      "url": "https://github.com/truenas/terraform-provider-truenas/releases/download/v1.10.0/terraform-provider-truenas_1.10.0_darwin_arm64.zip"
+      "sha256": "bcaf7202901d9b418071b2f253224697198efa9f348b2b3323c5b9d3f386a505",
+      "url": "https://github.com/truenas/terraform-provider-truenas/releases/download/v1.11.0/terraform-provider-truenas_1.11.0_darwin_arm64.zip"
     },
     "aarch64-linux": {
-      "sha256": "9254db20e0f935675b3b73d06a495e7a95824e76ad0e343170683891280256bc",
-      "url": "https://github.com/truenas/terraform-provider-truenas/releases/download/v1.10.0/terraform-provider-truenas_1.10.0_linux_arm64.zip"
+      "sha256": "0a024b1c78718170f19ac290d6b30865b60afa4c7fd4a14c63192ddc45f8becd",
+      "url": "https://github.com/truenas/terraform-provider-truenas/releases/download/v1.11.0/terraform-provider-truenas_1.11.0_linux_arm64.zip"
     },
     "i686-linux": {
-      "sha256": "f982fb42e84fa74cc7d4a32276c47ca8d1ff5e1a5eca79fde7842f8428306039",
-      "url": "https://github.com/truenas/terraform-provider-truenas/releases/download/v1.10.0/terraform-provider-truenas_1.10.0_linux_386.zip"
+      "sha256": "2c56588e2f04394e614b95fbf66828506c5c8cc01457e0213ec660a99efa3ad8",
+      "url": "https://github.com/truenas/terraform-provider-truenas/releases/download/v1.11.0/terraform-provider-truenas_1.11.0_linux_386.zip"
     },
     "x86_64-darwin": {
-      "sha256": "54d24bb0edc35ca9c9ce196fb051410f13f4596d5c5ae76d5429b2464df0dd02",
-      "url": "https://github.com/truenas/terraform-provider-truenas/releases/download/v1.10.0/terraform-provider-truenas_1.10.0_darwin_amd64.zip"
+      "sha256": "9901b410904d478f55639b692ed429137d19884f0f30192065fd319ff67888fe",
+      "url": "https://github.com/truenas/terraform-provider-truenas/releases/download/v1.11.0/terraform-provider-truenas_1.11.0_darwin_amd64.zip"
     },
     "x86_64-linux": {
-      "sha256": "1a66bc61642f2a516b6939d125f39c40cc73a047f6b18c55c6ae4437c27c0d27",
-      "url": "https://github.com/truenas/terraform-provider-truenas/releases/download/v1.10.0/terraform-provider-truenas_1.10.0_linux_amd64.zip"
+      "sha256": "c5e9648a03f4a9412e887753051efc55c7e679ea6938e9a0ebaf9e9642d31697",
+      "url": "https://github.com/truenas/terraform-provider-truenas/releases/download/v1.11.0/terraform-provider-truenas_1.11.0_linux_amd64.zip"
     }
   },
   "owner": "truenas",
   "repo": "truenas",
-  "version": "1.10.0"
+  "version": "1.11.0"
 }

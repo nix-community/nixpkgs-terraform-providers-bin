@@ -1,27 +1,27 @@
 {
   "archSrc": {
     "aarch64-darwin": {
-      "sha256": "3a2af015a1fc7f55ede08effeaf2e4cd6e3690a82d01cecec525f8aa8ca04c8b",
-      "url": "https://github.com/fgouteroux/terraform-provider-mimir/releases/download/v1.2.0/terraform-provider-mimir_1.2.0_darwin_arm64.zip"
+      "sha256": "53f801af7e65dfed2c3162e0e265e20b9daa1db15bfaef06af760edec0827684",
+      "url": "https://github.com/fgouteroux/terraform-provider-mimir/releases/download/v1.3.0/terraform-provider-mimir_1.3.0_darwin_arm64.zip"
     },
     "aarch64-linux": {
-      "sha256": "6fd71c177fa0d85afdcc754fd23d4ebe53790371a288d4cbe262df227a28dd36",
-      "url": "https://github.com/fgouteroux/terraform-provider-mimir/releases/download/v1.2.0/terraform-provider-mimir_1.2.0_linux_arm64.zip"
+      "sha256": "34e3aecc8e5f69283ca2f3a133d42ff565c79c526ad6747daa0f3f4edccabca9",
+      "url": "https://github.com/fgouteroux/terraform-provider-mimir/releases/download/v1.3.0/terraform-provider-mimir_1.3.0_linux_arm64.zip"
     },
     "i686-linux": {
-      "sha256": "c457fdf4db3f9065d3553e82df10e3b8f7e4e821968a45a48e514f476ad68191",
-      "url": "https://github.com/fgouteroux/terraform-provider-mimir/releases/download/v1.2.0/terraform-provider-mimir_1.2.0_linux_386.zip"
+      "sha256": "fb57bb63b145046025f16526a507c4353ef96f03da818146a05a2936a1deae8e",
+      "url": "https://github.com/fgouteroux/terraform-provider-mimir/releases/download/v1.3.0/terraform-provider-mimir_1.3.0_linux_386.zip"
     },
     "x86_64-darwin": {
-      "sha256": "511f297291d97420561edb20026529c5dc2e18b9d07031533efe4ca0c8d1efc6",
-      "url": "https://github.com/fgouteroux/terraform-provider-mimir/releases/download/v1.2.0/terraform-provider-mimir_1.2.0_darwin_amd64.zip"
+      "sha256": "1b96f02243b1088b4a1ff20ecfa7e169d3e53d34a38fe5fd3a0eed01214be788",
+      "url": "https://github.com/fgouteroux/terraform-provider-mimir/releases/download/v1.3.0/terraform-provider-mimir_1.3.0_darwin_amd64.zip"
     },
     "x86_64-linux": {
-      "sha256": "1b8de3eaebfdaaac429df7cf27822f364e9f6ce2b865f09797ddc4f1a1013fb4",
-      "url": "https://github.com/fgouteroux/terraform-provider-mimir/releases/download/v1.2.0/terraform-provider-mimir_1.2.0_linux_amd64.zip"
+      "sha256": "ad6bc4cbedf53b0c5acef6710c631af299780cbcbb1b8ceed57b1249a3f9e7c0",
+      "url": "https://github.com/fgouteroux/terraform-provider-mimir/releases/download/v1.3.0/terraform-provider-mimir_1.3.0_linux_amd64.zip"
     }
   },
   "owner": "fgouteroux",
   "repo": "mimir",
-  "version": "1.2.0"
+  "version": "1.3.0"
 }

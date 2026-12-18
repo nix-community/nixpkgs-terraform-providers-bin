@@ -1,23 +1,23 @@
 {
   "archSrc": {
     "aarch64-darwin": {
-      "sha256": "891a781b7a7a0706d5ac1315565ba4cf7df78efc0e925a9606a345d4b844f3d8",
-      "url": "https://github.com/strongdm/terraform-provider-sdm/releases/download/v18.3.0/terraform-provider-sdm_18.3.0_darwin_arm64.zip"
+      "sha256": "9fa382498a273d678699b8079db8ca97027910d4e127845e522c094a16eaeb6f",
+      "url": "https://github.com/strongdm/terraform-provider-sdm/releases/download/v18.4.0/terraform-provider-sdm_18.4.0_darwin_arm64.zip"
     },
     "aarch64-linux": {
-      "sha256": "2e000b0746fe79f3dafa25b333d838724b6c2aa7b857dc855cee38998e681a57",
-      "url": "https://github.com/strongdm/terraform-provider-sdm/releases/download/v18.3.0/terraform-provider-sdm_18.3.0_linux_arm64.zip"
+      "sha256": "baa2243d3224a209b135ec7b895b7bd804d064290eef0f2f48e80082fe752d98",
+      "url": "https://github.com/strongdm/terraform-provider-sdm/releases/download/v18.4.0/terraform-provider-sdm_18.4.0_linux_arm64.zip"
     },
     "x86_64-darwin": {
-      "sha256": "84d6520fce02c5c128378b164770722ddca57c6599090f684810eb8521c1bc19",
-      "url": "https://github.com/strongdm/terraform-provider-sdm/releases/download/v18.3.0/terraform-provider-sdm_18.3.0_darwin_amd64.zip"
+      "sha256": "81ec0c303ed426dc9d093611adc01ddaedf8ede9a2481bdf46c1e3bb881135ec",
+      "url": "https://github.com/strongdm/terraform-provider-sdm/releases/download/v18.4.0/terraform-provider-sdm_18.4.0_darwin_amd64.zip"
     },
     "x86_64-linux": {
-      "sha256": "f79d3cb25e32dbd61d007f674f5b11750a407ef49e2b050425c1675dfdf6ce09",
-      "url": "https://github.com/strongdm/terraform-provider-sdm/releases/download/v18.3.0/terraform-provider-sdm_18.3.0_linux_amd64.zip"
+      "sha256": "6b941d51f7a58fb7744ca3d8287be18b2f89f18ae93bb176c19291f756517289",
+      "url": "https://github.com/strongdm/terraform-provider-sdm/releases/download/v18.4.0/terraform-provider-sdm_18.4.0_linux_amd64.zip"
     }
   },
   "owner": "strongdm",
   "repo": "sdm",
-  "version": "18.3.0"
+  "version": "18.4.0"
 }
