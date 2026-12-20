@@ -1,27 +1,27 @@
 {
   "archSrc": {
     "aarch64-darwin": {
-      "sha256": "f3ef94ef56d61128c6f1b368c142b67c1372fd3f43ae96608eed0661d5e5f92a",
-      "url": "https://github.com/citrix/terraform-provider-citrixadc/releases/download/v3.0.3/terraform-provider-citrixadc_3.0.3_darwin_arm64.zip"
+      "sha256": "e27ad65a68d1c666ee8ed8311aa8d21fc0f6bbf77150a587c17d4d17574e55a6",
+      "url": "https://github.com/citrix/terraform-provider-citrixadc/releases/download/v3.0.4/terraform-provider-citrixadc_3.0.4_darwin_arm64.zip"
     },
     "aarch64-linux": {
-      "sha256": "16b02da641da6f1cac408dc5f4296960c96911609bc5740e4fbaada09e721aca",
-      "url": "https://github.com/citrix/terraform-provider-citrixadc/releases/download/v3.0.3/terraform-provider-citrixadc_3.0.3_linux_arm64.zip"
+      "sha256": "a4fee1d29bb2617b6113c3be02e81d7d94d6cf83a6ac2aec3597f1cc010daad1",
+      "url": "https://github.com/citrix/terraform-provider-citrixadc/releases/download/v3.0.4/terraform-provider-citrixadc_3.0.4_linux_arm64.zip"
     },
     "i686-linux": {
-      "sha256": "c9cd7ebfc5e5fc1c9979da643481e27459190982916ba5fc51f742fa89936560",
-      "url": "https://github.com/citrix/terraform-provider-citrixadc/releases/download/v3.0.3/terraform-provider-citrixadc_3.0.3_linux_386.zip"
+      "sha256": "caa3ea940d10918058313806954d2afc1c88bc292e439f6b22518a3e40d539db",
+      "url": "https://github.com/citrix/terraform-provider-citrixadc/releases/download/v3.0.4/terraform-provider-citrixadc_3.0.4_linux_386.zip"
     },
     "x86_64-darwin": {
-      "sha256": "18c53c13e6b53d52558ac53ec338bec9240ef3e2139610e6a1dc9a113101d6b2",
-      "url": "https://github.com/citrix/terraform-provider-citrixadc/releases/download/v3.0.3/terraform-provider-citrixadc_3.0.3_darwin_amd64.zip"
+      "sha256": "c13ea8fc061a8012de179f5d64979b672365eab9bb573517aa89574894dff374",
+      "url": "https://github.com/citrix/terraform-provider-citrixadc/releases/download/v3.0.4/terraform-provider-citrixadc_3.0.4_darwin_amd64.zip"
     },
     "x86_64-linux": {
-      "sha256": "1b40d833ce32f1b1eb97996adf90e65ad5137177b8a4c6ca8e9b120459258408",
-      "url": "https://github.com/citrix/terraform-provider-citrixadc/releases/download/v3.0.3/terraform-provider-citrixadc_3.0.3_linux_amd64.zip"
+      "sha256": "eb7047d1b5d7ddd323a8326d1f518c2e9bc19211175cc03b47a33274d5734ac4",
+      "url": "https://github.com/citrix/terraform-provider-citrixadc/releases/download/v3.0.4/terraform-provider-citrixadc_3.0.4_linux_amd64.zip"
     }
   },
   "owner": "citrix",
   "repo": "citrixadc",
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

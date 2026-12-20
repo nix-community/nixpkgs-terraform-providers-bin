@@ -1,27 +1,27 @@
 {
   "archSrc": {
     "aarch64-darwin": {
-      "sha256": "679278bcad4714658b9873723e8b640dd4724470b8e9d41bd485d9b311de60e5",
-      "url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.12.5/terraform-provider-harbor_3.12.5_darwin_arm64.zip"
+      "sha256": "0bdb3e45da5f50eadcf25866ca651b0965689b44a7b89e455ae6112a90fa5b8c",
+      "url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.13.0/terraform-provider-harbor_3.13.0_darwin_arm64.zip"
     },
     "aarch64-linux": {
-      "sha256": "c5b84bc9d1942f5692e16a497bfc161971f15b8e2930dc8c29167828b298ad91",
-      "url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.12.5/terraform-provider-harbor_3.12.5_linux_arm64.zip"
+      "sha256": "23c2c2dd9f17aa710c633836c80059a818e47d5423bfc0fec8a83cd9089aeadc",
+      "url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.13.0/terraform-provider-harbor_3.13.0_linux_arm64.zip"
     },
     "i686-linux": {
-      "sha256": "8c57e6b87d529f1cf826ea06dbf07c46d8e41cd269ca5e707c92d2ac5944ee03",
-      "url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.12.5/terraform-provider-harbor_3.12.5_linux_386.zip"
+      "sha256": "7afcfc283094d67d4dca3752df93189cb7d7e3011e954e0beb6b310c9baca358",
+      "url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.13.0/terraform-provider-harbor_3.13.0_linux_386.zip"
     },
     "x86_64-darwin": {
-      "sha256": "1d2025fd1a9aed76c769ee5aa962b6a69eb95267ef5c0a16938419cccd63e65e",
-      "url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.12.5/terraform-provider-harbor_3.12.5_darwin_amd64.zip"
+      "sha256": "03facd93df3a2b0ea74cc31ca4647a094ea793c937ee26c885ee7f13c6ce5d70",
+      "url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.13.0/terraform-provider-harbor_3.13.0_darwin_amd64.zip"
     },
     "x86_64-linux": {
-      "sha256": "94f515327e161deecf3ce1d5befa5696ce87fea92de3a54a4abc13e83626201d",
-      "url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.12.5/terraform-provider-harbor_3.12.5_linux_amd64.zip"
+      "sha256": "68dd2aa7a3ebb722a18143ef2f68524062c911ba761826879a74275b467a2008",
+      "url": "https://github.com/goharbor/terraform-provider-harbor/releases/download/v3.13.0/terraform-provider-harbor_3.13.0_linux_amd64.zip"
     }
   },
   "owner": "goharbor",
   "repo": "harbor",
-  "version": "3.12.5"
+  "version": "3.13.0"
 }

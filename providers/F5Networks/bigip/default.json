@@ -1,27 +1,27 @@
 {
   "archSrc": {
     "aarch64-darwin": {
-      "sha256": "3980071cc865c215e687b7e1b4ad2a124330e811b3920e18c9774b7f7bc72c97",
-      "url": "https://github.com/F5Networks/terraform-provider-bigip/releases/download/v1.29.0/terraform-provider-bigip_1.29.0_darwin_arm64.zip"
+      "sha256": "77c1693dee720094c2e45fd43e7ee42c209d7eba023937932aece1c8405446a5",
+      "url": "https://github.com/F5Networks/terraform-provider-bigip/releases/download/v1.30.0/terraform-provider-bigip_1.30.0_darwin_arm64.zip"
     },
     "aarch64-linux": {
-      "sha256": "0c038e40d8d46129758f650c1a8a776e125f717a905590ec0ff1574d11bed7bf",
-      "url": "https://github.com/F5Networks/terraform-provider-bigip/releases/download/v1.29.0/terraform-provider-bigip_1.29.0_linux_arm64.zip"
+      "sha256": "abd633f4847f5f0e3b363eeb98895f7e4da7d63d0b4befff648335b4a1d10a6c",
+      "url": "https://github.com/F5Networks/terraform-provider-bigip/releases/download/v1.30.0/terraform-provider-bigip_1.30.0_linux_arm64.zip"
     },
     "i686-linux": {
-      "sha256": "ebb64b48d1d58ff0533b08fb96fa2b6ea5100e36a24f1d6514ae88d1375bfffb",
-      "url": "https://github.com/F5Networks/terraform-provider-bigip/releases/download/v1.29.0/terraform-provider-bigip_1.29.0_linux_386.zip"
+      "sha256": "785ed1dd7bd9829ee7c7dfe847724081e941fd16f3c7abca45e90d4a824b4b36",
+      "url": "https://github.com/F5Networks/terraform-provider-bigip/releases/download/v1.30.0/terraform-provider-bigip_1.30.0_linux_386.zip"
     },
     "x86_64-darwin": {
-      "sha256": "e3115c176a671ec1701e24e5d1a5d3afbd1f6adb3e675c82582b292c514fd973",
-      "url": "https://github.com/F5Networks/terraform-provider-bigip/releases/download/v1.29.0/terraform-provider-bigip_1.29.0_darwin_amd64.zip"
+      "sha256": "93c2986d98adfdcd5530cefb6ee92130fdfce3079acd21671e530e727cf68189",
+      "url": "https://github.com/F5Networks/terraform-provider-bigip/releases/download/v1.30.0/terraform-provider-bigip_1.30.0_darwin_amd64.zip"
     },
     "x86_64-linux": {
-      "sha256": "5c1cb99f2946682d34ab1806c4b27c6d7ec25306486d5a43e5284dc269dd13b5",
-      "url": "https://github.com/F5Networks/terraform-provider-bigip/releases/download/v1.29.0/terraform-provider-bigip_1.29.0_linux_amd64.zip"
+      "sha256": "ed9f4896b0b5ba4ac6718bc23369aeedf607d6a88b98b2e51c55691a88036e7a",
+      "url": "https://github.com/F5Networks/terraform-provider-bigip/releases/download/v1.30.0/terraform-provider-bigip_1.30.0_linux_amd64.zip"
     }
   },
   "owner": "F5Networks",
   "repo": "bigip",
-  "version": "1.29.0"
+  "version": "1.30.0"
 }
