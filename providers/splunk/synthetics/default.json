@@ -1,27 +1,27 @@
 {
   "archSrc": {
     "aarch64-darwin": {
-      "sha256": "f9eb13bc1465999cc0c9671e823e32b0c4f0da2748ef7c9d3004576673655e94",
-      "url": "https://github.com/splunk/terraform-provider-synthetics/releases/download/v4.1.0/terraform-provider-synthetics_4.1.0_darwin_arm64.zip"
+      "sha256": "f2a3d71c717097f7aee5162de859baef8b5f4f2dca7b18222b982fdf91d4cfec",
+      "url": "https://github.com/splunk/terraform-provider-synthetics/releases/download/v4.2.0/terraform-provider-synthetics_4.2.0_darwin_arm64.zip"
     },
     "aarch64-linux": {
-      "sha256": "cc080abdff8f5e237821957126fd889be84182e7f1badb4e238b583a6c1e2d86",
-      "url": "https://github.com/splunk/terraform-provider-synthetics/releases/download/v4.1.0/terraform-provider-synthetics_4.1.0_linux_arm64.zip"
+      "sha256": "5ea9e585a9e53b6f19d983c0ae7b633e2304ac1e2724010a1660092713544c2a",
+      "url": "https://github.com/splunk/terraform-provider-synthetics/releases/download/v4.2.0/terraform-provider-synthetics_4.2.0_linux_arm64.zip"
     },
     "i686-linux": {
-      "sha256": "b801f9fbd2bd3baeb3e9c0c96ea4fff18bf1edd4cb3c0e566381d22f240db586",
-      "url": "https://github.com/splunk/terraform-provider-synthetics/releases/download/v4.1.0/terraform-provider-synthetics_4.1.0_linux_386.zip"
+      "sha256": "35e7f94512d719af63a2e1c679c1d5f6d6c3475151307d38036029c6364beaa4",
+      "url": "https://github.com/splunk/terraform-provider-synthetics/releases/download/v4.2.0/terraform-provider-synthetics_4.2.0_linux_386.zip"
     },
     "x86_64-darwin": {
-      "sha256": "a3b33faf812674fd2cc815979e2a2d165b6719854e40796309705d9cdd458997",
-      "url": "https://github.com/splunk/terraform-provider-synthetics/releases/download/v4.1.0/terraform-provider-synthetics_4.1.0_darwin_amd64.zip"
+      "sha256": "1213f40b0fa43a57c569ecc1496426801f70c3a7a83abf023a41fb6cbdbbbdc0",
+      "url": "https://github.com/splunk/terraform-provider-synthetics/releases/download/v4.2.0/terraform-provider-synthetics_4.2.0_darwin_amd64.zip"
     },
     "x86_64-linux": {
-      "sha256": "4ae6b25a5eeae7e4b0ae4993b2685cce9346a5f2797584ac8ff6989e4348331a",
-      "url": "https://github.com/splunk/terraform-provider-synthetics/releases/download/v4.1.0/terraform-provider-synthetics_4.1.0_linux_amd64.zip"
+      "sha256": "98d2e66545c8106a1a636c241b7951dd519eb2f61532f5d92886913da28b545d",
+      "url": "https://github.com/splunk/terraform-provider-synthetics/releases/download/v4.2.0/terraform-provider-synthetics_4.2.0_linux_amd64.zip"
     }
   },
   "owner": "splunk",
   "repo": "synthetics",
-  "version": "4.1.0"
+  "version": "4.2.0"
 }
