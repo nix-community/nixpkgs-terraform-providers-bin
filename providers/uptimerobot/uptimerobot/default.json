@@ -1,0 +1,23 @@
+{
+  "archSrc": {
+    "aarch64-darwin": {
+      "sha256": "fe4352b29979b36c1d10c376f45731a7c6c938f864cbcd48221e7cf7b6015987",
+      "url": "https://github.com/uptimerobot/terraform-provider-uptimerobot/releases/download/v1.16.0/terraform-provider-uptimerobot_1.16.0_darwin_arm64.zip"
+    },
+    "aarch64-linux": {
+      "sha256": "04572ab4e5cf49870c27ba03817ffcdeb0d464d49d376e2001518caa25e8dc45",
+      "url": "https://github.com/uptimerobot/terraform-provider-uptimerobot/releases/download/v1.16.0/terraform-provider-uptimerobot_1.16.0_linux_arm64.zip"
+    },
+    "x86_64-darwin": {
+      "sha256": "c82ebe6a2353649b58d98fc7072b176898ee20aef0917177c39447479112dee1",
+      "url": "https://github.com/uptimerobot/terraform-provider-uptimerobot/releases/download/v1.16.0/terraform-provider-uptimerobot_1.16.0_darwin_amd64.zip"
+    },
+    "x86_64-linux": {
+      "sha256": "f17a1baf860302dfff8b33172ef97235305ad80957903d386821e2c6a02afd84",
+      "url": "https://github.com/uptimerobot/terraform-provider-uptimerobot/releases/download/v1.16.0/terraform-provider-uptimerobot_1.16.0_linux_amd64.zip"
+    }
+  },
+  "owner": "uptimerobot",
+  "repo": "uptimerobot",
+  "version": "1.16.0"
+}
