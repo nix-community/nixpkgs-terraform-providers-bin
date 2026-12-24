@@ -1,27 +1,27 @@
 {
   "archSrc": {
     "aarch64-darwin": {
-      "sha256": "9b3e2721abbd8db9ba0bf3e404387abccc64d1d9573dd80269782234ff10bdf8",
-      "url": "https://github.com/okta/terraform-provider-okta/releases/download/v8.1.0/terraform-provider-okta_8.1.0_darwin_arm64.zip"
+      "sha256": "e878c0a5d473a78b4e605f27ad1c519077efab613cd5f3c7c0c03763030ba036",
+      "url": "https://github.com/okta/terraform-provider-okta/releases/download/v8.2.0/terraform-provider-okta_8.2.0_darwin_arm64.zip"
     },
     "aarch64-linux": {
-      "sha256": "a9e1d0786d67ea89732a6ea3c06e435171fd04fe05604296df25dc2adefc5fe2",
-      "url": "https://github.com/okta/terraform-provider-okta/releases/download/v8.1.0/terraform-provider-okta_8.1.0_linux_arm64.zip"
+      "sha256": "54dcad5ea73944a1979b3b38fe56e86c7ae912ee1e3ad0210c38e5f612880049",
+      "url": "https://github.com/okta/terraform-provider-okta/releases/download/v8.2.0/terraform-provider-okta_8.2.0_linux_arm64.zip"
     },
     "i686-linux": {
-      "sha256": "a5e6dccc84249f5859d83ca51362f56034a49bbd6e947c8ecaad0b5a1e9de400",
-      "url": "https://github.com/okta/terraform-provider-okta/releases/download/v8.1.0/terraform-provider-okta_8.1.0_linux_386.zip"
+      "sha256": "f9b0787defaaa7d8539235720e382e0495ebfef61d58cae36e2427b30d436a59",
+      "url": "https://github.com/okta/terraform-provider-okta/releases/download/v8.2.0/terraform-provider-okta_8.2.0_linux_386.zip"
     },
     "x86_64-darwin": {
-      "sha256": "0de7c392fe6c7c8b0020a40049b1044516be1dee578d3804859561ba68785393",
-      "url": "https://github.com/okta/terraform-provider-okta/releases/download/v8.1.0/terraform-provider-okta_8.1.0_darwin_amd64.zip"
+      "sha256": "699671e38203e086ebf83119034155f9ddeb3edbb7aeadef4ac90d4e9cbebdc8",
+      "url": "https://github.com/okta/terraform-provider-okta/releases/download/v8.2.0/terraform-provider-okta_8.2.0_darwin_amd64.zip"
     },
     "x86_64-linux": {
-      "sha256": "287717f6dfe79facc706fa2333a3500b05f343115b14843b0aaca93d86c947ec",
-      "url": "https://github.com/okta/terraform-provider-okta/releases/download/v8.1.0/terraform-provider-okta_8.1.0_linux_amd64.zip"
+      "sha256": "4511b23880aa9bcd947cba954c6cc3f4ee4adae5694770e1b65fd15701918e2f",
+      "url": "https://github.com/okta/terraform-provider-okta/releases/download/v8.2.0/terraform-provider-okta_8.2.0_linux_amd64.zip"
     }
   },
   "owner": "okta",
   "repo": "okta",
-  "version": "8.1.0"
+  "version": "8.2.0"
 }
